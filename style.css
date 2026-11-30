@@ -1,7 +1,7 @@
 /* ============================================================
    Maison MRKT — Creator Network Invite
    Aesthetic: brat / post-techno / neon / pixel grid
-   Palette: Lime #8ACE00 · Neon Pink #FF2D55 · Black #0A0A0A
+   Palette: Lime #8ACE00 · Neon Pink #d82521 · Black #0A0A0A
    Font:   Maison Neue Extended (Book / Demi) + system mono
    ============================================================ */
 
@@ -39,12 +39,12 @@
 }
 
 :root {
-  --pink: #FF2D55;
+  --pink: #d82521;
   --bg: #D6D6D6;
   --bg-card: #CCCCCC;
-  --text: #FF2D55;
-  --muted: rgba(255,45,85,0.6);
-  --dim: rgba(255,45,85,0.35);
+  --text: #d82521;
+  --muted: rgba(216,37,33,0.6);
+  --dim: rgba(216,37,33,0.35);
   --font: 'Maison Neue Extended', 'Helvetica Neue', sans-serif;
   --mono: ui-monospace, 'SF Mono', 'Cascadia Mono', 'Consolas', monospace;
 }
@@ -519,7 +519,7 @@ body::after {
 
 .btn-primary:hover {
   transform: translateY(-1px);
-  box-shadow: 0 6px 24px rgba(255, 45, 85, 0.3);
+  box-shadow: 0 6px 24px rgba(216, 37, 33, 0.3);
 }
 
 .btn-primary:active {
@@ -536,7 +536,7 @@ body::after {
 }
 
 .btn-secondary:hover {
-  background: rgba(255, 45, 85, 0.06);
+  background: rgba(216, 37, 33, 0.06);
   transform: translateY(-1px);
 }
 
