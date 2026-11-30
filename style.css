@@ -415,6 +415,16 @@ body::after {
   margin-bottom: 24px;
 }
 
+.invite-subtitle {
+  font-family: var(--font);
+  font-size: 0.75rem;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+
 /* Thin decorative rule under title */
 .invite-title::after {
   content: '';
