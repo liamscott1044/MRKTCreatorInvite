@@ -10,7 +10,7 @@
   const SUBMIT_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwd2_PPNi79OiiIJ7jr5igPpAJpjYh_AJAww1bxtxPhrFH_XYh5tuBUqwSasGZzQf63/exec';
 
   // DEPLOY: Replace with your real invite URL
-  const INVITE_URL = 'https://invite.maisonmrkt.com'; // PLACEHOLDER_DOMAIN
+  const INVITE_URL = 'https://creatorcommerce.com'; // PLACEHOLDER_DOMAIN
 
   // ---- Refs ----
   const screens = {
