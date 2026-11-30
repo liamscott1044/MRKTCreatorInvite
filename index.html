@@ -35,8 +35,13 @@
 </head>
 <body>
 
+  <a href="#app" class="skip-link">Skip to content</a>
+
   <!-- Full-screen photo background for envelope screen -->
   <div class="envelope-bg" id="envelope-bg" aria-hidden="true"></div>
+
+  <!-- Live region for screen reader announcements -->
+  <div id="sr-announce" aria-live="polite" aria-atomic="true" class="sr-only"></div>
 
   <!-- ===== SCREEN 1: ENVELOPE ===== -->
   <main id="app">
@@ -83,9 +88,9 @@
     </section>
 
     <!-- ===== SCREEN 2: INVITE CARD ===== -->
-    <section id="invite-screen" class="screen">
+    <section id="invite-screen" class="screen" aria-hidden="true">
       <!-- Logo tickers -->
-      <div class="ticker-wrap">
+      <div class="ticker-wrap" aria-hidden="true">
         <div class="ticker ticker-right">
           <div class="ticker-track">
             <img src="logos/logo-16.png" alt="" class="ticker-logo"><img src="logos/logo-4.png" alt="" class="ticker-logo"><img src="logos/logo-6.png" alt="" class="ticker-logo"><img src="logos/logo-12.png" alt="" class="ticker-logo"><img src="logos/logo-1.png" alt="" class="ticker-logo"><img src="logos/logo-9.png" alt="" class="ticker-logo"><img src="logos/logo-14.png" alt="" class="ticker-logo"><img src="logos/logo-5.png" alt="" class="ticker-logo"><img src="logos/logo-13.png" alt="" class="ticker-logo">
@@ -128,7 +133,7 @@
     </section>
 
     <!-- ===== SCREEN 3: RSVP FORM ===== -->
-    <section id="rsvp-screen" class="screen">
+    <section id="rsvp-screen" class="screen" aria-hidden="true">
       <div class="form-card">
         <p class="form-kicker">rsvp</p>
         <form id="rsvp-form" novalidate>
@@ -150,7 +155,7 @@
     </section>
 
     <!-- ===== SCREEN 4: CONFIRMATION ===== -->
-    <section id="confirm-screen" class="screen">
+    <section id="confirm-screen" class="screen" aria-hidden="true" role="status">
       <div class="confirm-card">
         <div class="confirm-check">
           <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">

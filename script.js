@@ -26,9 +26,22 @@
   const shareBtn      = document.getElementById('share-btn');
 
   // ---- Helpers ----
+  var srAnnounce = document.getElementById('sr-announce');
+  var screenLabels = {
+    envelope: '',
+    invite: 'Invitation details',
+    rsvp: 'RSVP form',
+    confirm: "You're in. Thank you for your RSVP.",
+  };
+
   function showScreen(name) {
-    Object.values(screens).forEach(s => s.classList.remove('active'));
+    // Toggle active class and aria-hidden
+    Object.entries(screens).forEach(function ([key, s]) {
+      s.classList.remove('active');
+      s.setAttribute('aria-hidden', 'true');
+    });
     screens[name].classList.add('active');
+    screens[name].setAttribute('aria-hidden', 'false');
 
     // Stretch tickers to full viewport width
     if (name === 'invite') {
@@ -38,6 +51,15 @@
     // Scroll to top and unlock scroll for form
     window.scrollTo(0, 0);
     document.body.style.overflow = name === 'rsvp' ? 'auto' : 'hidden';
+
+    // Move focus to the new screen
+    screens[name].setAttribute('tabindex', '-1');
+    screens[name].focus({ preventScroll: true });
+
+    // Announce to screen readers
+    if (screenLabels[name]) {
+      srAnnounce.textContent = screenLabels[name];
+    }
   }
 
   function getRef() {
