@@ -126,7 +126,7 @@
     // Log to console (always, for debugging)
     console.log('[RSVP Submission]', data);
 
-    // Fire and forget — no-cors response is opaque anyway
+    // Fire and forget — no-cors responses are opaque anyway
     if (SUBMIT_ENDPOINT) {
       fetch(SUBMIT_ENDPOINT, {
         method: 'POST',
@@ -138,6 +138,20 @@
         console.error('[RSVP Submit Error]', err);
       });
     }
+
+    // Redundancy: also submit to Google Form backup
+    var formData = new URLSearchParams();
+    formData.append('entry.443034929', data.name);
+    formData.append('entry.784174639', data.instagram);
+    formData.append('entry.2146246051', data.email);
+    fetch('https://docs.google.com/forms/d/e/1FAIpQLSflgF9tq0gu4Bk6K_rKLBGbcE1VfdmY3UgqZT7fGH6a2l17_g/formResponse', {
+      method: 'POST',
+      mode: 'no-cors',
+      keepalive: true,
+      body: formData,
+    }).catch((err) => {
+      console.error('[RSVP Form Backup Error]', err);
+    });
 
     showScreen('confirm');
   });
